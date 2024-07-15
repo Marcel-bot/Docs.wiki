@@ -2,7 +2,11 @@
 
 Cadrul bazei este realizat din țeavă rectangulară de oțel și sudată în formă octagonală. Acest cadru este acoperit în partea de sus cu o placă de aluminiu, iar pe laterale cu panouri printate 3D. Am ales oțelul datorită necesității unei structuri rigide și rezistente, iar panourile au fost printate 3D pentru a evita utilizarea unei mașini CNC pentru găurirea acestora.
 
+![Cadru](https://github.com/Marcel-bot/Docs/blob/main/Gallery/Marcel%20Cadru.jpg)
+
 Partea superioară este integral printată 3D și construită în jurul unei piese structurale care se ocupă de suspendarea corpului și montarea capului și a brațelor. Corpul este printat 3D deoarece acesta este unul dintre puținele procese de fabricație la îndemâna noastră care ne permite să realizăm forme complexe.
+
+![Head](https://github.com/Marcel-bot/Docs/blob/main/Gallery/Head%20good.png)
 
 Zona abdominală este o carcasă printată 3d și este acoperită cu 
 
@@ -18,10 +22,13 @@ Robotul este acționat electric și include:
 
 Motoarele Nema 23 sunt utilizate pentru acționarea bazelor mobile ale robotului. Aceste motoare sunt alese datorită cuplului lor ridicat și preciziei în poziționare, esențiale pentru o mișcare controlată și stabilă. Motoarele pas cu pas permit controlul precis al poziției, vitezei și accelerației prin comenzi digitale.
 
+![Wheel assembly](https://github.com/Marcel-bot/Docs/blob/main/Gallery/Wheel%20assembly.png)
+
 ### Servomotoare MG966R și MG90S
 
 Servomotoarele MG966R sunt utilizate în articulațiile brațelor robotului, oferind cuplu mare și stabilitate necesară pentru manipularea obiectelor. Aceste servomotoare sunt esențiale pentru mișcările complexe și precise ale brațelor. Servomotoarele MG90S, mai mici și mai ușoare, sunt folosite pentru mișcările care necesită mai puțină forță, cum ar fi încheietura și clesoștele robotului.
 
+![arm](https://github.com/Marcel-bot/Docs/blob/main/Gallery/Marcel%20Arm.jpg)
 ## Mișcare
 
 Brațele robotului prezintă fiecare 5 grade de libertate, fiind controlate cu ajutorul cinematicii inverse. Aceasta metodă permite calcularea unghiurilor articulațiilor necesare pentru a poziționa capătul brațului într-o locație specifică în spațiu. Aceste grade de libertate oferă brațelor o gamă largă de mișcări, incluzând rotații și translații complexe.
