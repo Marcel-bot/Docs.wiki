@@ -1,3 +1,6 @@
+# Marcel
+![Marcel!](https://github.com/Marcel-bot/Docs/blob/main/Gallery/Marcel%20render.PNG)
+
 Marcel este un robot umanoi social care are ca scop automatizarea anumitor servicii precum:
 
 - Recepție și ghidare
