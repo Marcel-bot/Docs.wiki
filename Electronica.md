@@ -1,10 +1,10 @@
-# Components
-|Component name|Number|
+# Componente
+|Numele Piesei|Număr|
 |-|-|
 |Raspberry PI 5|1|
 |ESP 32|3|
 |Arduino Nano|4|
-|Esp32 CAM|1|
+|Serioux Webcam|2|
 |GC9A01 Display|2|
 |Visaton K 50 WP|1|
 |MG996R Motor|10|
@@ -12,15 +12,18 @@
 |NEMA23 Motor|2|
 |TB6600 Driver|2|
 |HC-SR04|6|
-|24v Battery|1(în viitor)|
-|Modul Voltmetru|1|
+|24v Battery|1|
 
 # Raspberry Pi:
 Am optat pentru utilizarea unui Raspberry Pi pentru procesarea datelor datorită ușurinței de utilizare și capacității de a satisface cerințele noastre de calcul. Platforma oferă flexibilitate și accesibilitate, fiind ideală pentru conectarea robotului la un server, unde va fi procesat modelul de inteligență artificială.
+
 # ESP32:
 Folosim ESP32 pentru operațiuni care necesită un procesor mai performant și mai mult RAM decât ne poate oferi un Arduino Nano, cum ar fi comunicarea între Arduino Nano-uri și Raspberry Pi sau controlul ochilor robotului. 
 # Arduino Nano:
 Am ales Arduino Nano pentru controlul circuitelor interioare ale robotului, cum ar fi controlul mâinilor, gâtului și mișcarea bazei. Aceste plăci compacte sunt ușor de găsit, simplu de utilizat și eficiente din punct de vedere al consumului de curent, ceea ce este esențial pentru funcționarea pe baterii a robotului nostru.
+
+# Camerele Web
+Am optat pentru utilizarea a două camere web modificate pe care le-am integrat în carcasa robotului nostru. Aceste camere sunt esențiale pentru sistemul de viziune computerizată. Am ales 2 pentru a putea estima distanța între robot și obiecte.
 
 # Alimentare
 ## Sursă de Alimentare:
