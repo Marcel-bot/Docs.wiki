@@ -1,55 +1,55 @@
-# Introduction
+# Introducere
 
-Even though the code in Marcel is what's making him do all kinds of tasks, there was a lot of thinking and pre-planning to writing that code. This page explains how the most important features of Marcel work, such as:
-- Inverse Kinematics
-- Differential Steering
-- The event system
-- Detecting video changes and image processing
-- Detecting audio changes and STT
-- Processing text, Chat models and TTS
-- Saving instances
+Chiar dacă codul din Marcel este ceea ce îi permite să efectueze diverse sarcini, a fost nevoie de multă gândire și planificare înainte de a scrie acel cod. Această pagină explică cum funcționează cele mai importante caracteristici ale lui Marcel, cum ar fi:
+- Cinematica inversă
+- Direcția diferențială
+- Sistemul de evenimente
+- Detectarea schimbărilor video și procesarea imaginii
+- Detectarea schimbărilor audio și STT
+- Procesarea textului, modelele de chat și TTS
+- Salvarea instanțelor
 
-# Inverse Kinematics
+# Cinematica inversă
 
-The inverse kinematics in Marcel are used to control the position of the arm. It all resumes to finding the position of the elbow on the circle intersection of the 2 spheres determined by the 2 links of the arm and the origin and destination points. For more information and a document that goes into detail about the math, you can check out our [Docs](https://github.com/Marcel-bot/Docs).
+Cinematica inversă în Marcel este utilizată pentru a controla poziția brațului. Se rezumă la găsirea poziției cotului la intersecția cercului determinat de cele două sfere formate de cele două segmente ale brațului și punctele de origine și destinație. Pentru mai multe informații și un document care detaliază matematica, puteți consulta [Documentația noastră](https://github.com/Marcel-bot/Docs).
 
-# Differential Steering
+# Direcția diferențială
 
-The differential steering is used to control how the whole robot moves using its wheels. It tries to transform some input params like speed and direction to numbers representing the speed each wheel should have. For more information and a document that goes into detail about the math, you can check out our [Docs](https://github.com/Marcel-bot/Docs).
+Direcția diferențială este utilizată pentru a controla modul în care robotul se deplasează folosind roțile sale. Se încearcă transformarea unor parametri de intrare precum viteza și direcția în numere care reprezintă viteza pe care ar trebui să o aibă fiecare roată. Pentru mai multe informații și un document care detaliază matematica, puteți consulta [Documentația noastră](https://github.com/Marcel-bot/Docs).
 
-# The event and action system
+# Sistemul de evenimente și acțiuni
 
-We can imagine all functional objects in the world as doing the same thing, receiving inputs and executing actions based on these inputs to create outputs (results). This is true not only for simple functions in programming, but for everything! Even humans are at their core machines that receive all kind of olfactive, visual, audio, tactile, gustative and more types of inputs to produce outputs such as moving around, speaking, interacting with the world etc. In a similar pattern, the humanoid robot Marcel can receive video, audio and distance information through the ultrasonic sensors and can use them to create outputs such as eye display, hand movement, body movement, head turning, sound producing but also command executing, and event scheduling, two ways for the Brain to, in a way, communicate with itself and better process.
+Putem imagina toate obiectele funcționale din lume ca făcând același lucru: primind intrări și executând acțiuni pe baza acestor intrări pentru a crea ieșiri (rezultate). Acest lucru este adevărat nu doar pentru funcțiile simple din programare, ci pentru orice! Chiar și oamenii sunt, în esență, mașini care primesc tot felul de intrări olfactive, vizuale, auditive, tactile, gustative și multe altele pentru a produce ieșiri, cum ar fi deplasarea, vorbirea, interacțiunea cu lumea etc. Într-un mod similar, robotul umanoid Marcel poate primi informații video, audio și de distanță prin senzorii ultrasonici și le poate folosi pentru a crea ieșiri, cum ar fi afișarea pe ecranul ochilor, mișcarea mâinilor, mișcarea corpului, rotirea capului, producerea de sunete, dar și executarea de comenzi și programarea de evenimente, două modalități prin care Creierul poate comunica cu sine însuși și procesa mai bine.
 
-## Actions
-Actions are, by far, the most important thing that Marcel can do, because they can influence the world around them. Actions can be split into different categories:
- - Interaction
- - Action schedule
- - Executing (executing commands in a bash terminal)
- - Callback (marking any action as needing post processing and calling the LLM with its and previous outputs)
+## Acțiuni
+Acțiunile sunt, de departe, cel mai important lucru pe care Marcel îl poate face, deoarece pot influența lumea din jurul lor. Acțiunile pot fi împărțite în diferite categorii:
+ - Interacțiune
+ - Programare acțiuni
+ - Executare (executarea comenzilor într-un terminal bash)
+ - Callback (marcarea oricărei acțiuni ca având nevoie de postprocesare și apelarea LLM cu aceasta și ieșirile anterioare)
 
-### Interaction
-Interaction means using a piece of hardware in any way to interact with the world.
-There are multiple kinds of interactions:
- - Speaking
- - Hand moving
- - Body moving
- - Neck turning
- - Eye displaying
+### Interacțiune
+Interacțiunea înseamnă utilizarea unei piese de hardware în orice mod pentru a interacționa cu lumea.
+Există mai multe tipuri de interacțiuni:
+ - Vorbire
+ - Mișcarea mâinilor
+ - Mișcarea corpului
+ - Rotirea gâtului
+ - Afișarea pe ecranul ochilor
 
-Each is triggered using proper commands as described in the Embedded section of the Wiki.
+Fiecare este declanșată folosind comenzi adecvate, așa cum este descris în secțiunea Embedded din Wiki.
 
-### Action schedule
-Action schedule is Scheduling an action for the future. Actions can be composite. Actions can also run in groups as threads and either wait for the next one to finish or executing immediately. 
+### Programare acțiuni
+Programarea acțiunilor înseamnă programarea unei acțiuni pentru viitor. Acțiunile pot fi compuse. Acțiunile pot, de asemenea, să ruleze în grupuri ca fire de execuție și fie să aștepte ca următoarea să se termine, fie să se execute imediat.
 
-# Detecting video changes and image processing
+# Detectarea schimbărilor video și procesarea imaginii
 
-# Detecting audio changes and STT
+# Detectarea schimbărilor audio și STT
 
-# Processing text, Chat models and TTS
+# Procesarea textului, modelele de chat și TTS
 
-# Saving instances
+# Salvarea instanțelor
 
-- Motions & actions
-- Chats & environment actions
-- Photos
+- Mișcări și acțiuni
+- Chat-uri și acțiuni de mediu
+- Fotografii
