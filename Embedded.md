@@ -92,6 +92,7 @@ If one or more of the components didn’t report back, it means that the message
 
 > [!WARNING]  
 > Microcontrollers will be stuck in a paused state on boot until first asked to give the initial status. To make a microcontroller work, you must give it approval to send you the boot up message. This is done to avoid situations where a component nested deeper boots before its master, sends a message, but the message gets lost due to the processing system not working yet.
+
 > [!IMPORTANT]
 > The universal confirmation request message received from a master will be `*`.
 
