@@ -1,3 +1,5 @@
+![Electronics Top](https://github.com/Marcel-bot/Docs/blob/main/Gallery/IMG_20240725_140053805.jpg)
+![Electronics Bottom](https://github.com/Marcel-bot/Docs/blob/main/Gallery/IMG_20240725_135426051_HDR.jpg)
 # Componente
 |Numele Piesei|Număr|
 |-|-|
