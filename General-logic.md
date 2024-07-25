@@ -11,7 +11,7 @@ Chiar dacă codul din Marcel este ceea ce îi permite să efectueze diverse sarc
 
 # Cinematica inversă
 
-Cinematica inversă în Marcel este utilizată pentru a controla poziția brațului. Se rezumă la găsirea poziției cotului la intersecția cercului determinat de cele două sfere formate de cele două segmente ale brațului și punctele de origine și destinație. Pentru mai multe informații și un document care detaliază matematica, puteți consulta [Documentația noastră](https://github.com/Marcel-bot/Docs).
+Cinematica inversă în Marcel este utilizată pentru a controla poziția brațului. Se rezumă la găsirea poziției cotului la intersecția cercului determinat de cele două sfere formate de cele două segmente ale brațului și punctele de origine și destinație. Pentru mai multe informații și un document care detaliază matematica, puteți consulta [Documentația noastră](https://github.com/Marcel-bot/Docs/blob/main/math/Hands%20Inverse%20Kinematics/Hands%20Inverse%20Kinematics.pdf).
 
 # Direcția diferențială
 
