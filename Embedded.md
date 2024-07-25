@@ -122,7 +122,7 @@ The Base microcontroller is meant to manage communication between the Brain and 
 ### Commands
 
 | Command | Value | Description |
-| - | - |
+| - | - | - |
 | S | any | Changes the value of a setting |
 | T | None | Gets the current settings |
 | M | <left_speed> <right_speed> | Sets the speed of the wheels |
