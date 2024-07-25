@@ -130,6 +130,8 @@ The Base microcontroller is meant to manage communication between the Brain and 
 | T | None | Gets the current settings |
 | M | <left_speed> <right_speed> | Sets the speed of the wheels |
 | $ | None | Get the current ultrasonic values. Works exactly like the communication between Base and Ultrasonic |
+| ! | None | Alarm mode. Makes Wheels go into alarm mode | - |
+| ~ | None | Stops alarm mode for the wheels | - |
 
 ### Settings
 
@@ -202,9 +204,9 @@ The Wheels microcontroller only purpose is to move the wheels. It receives the d
 
 | Command | Value | Description | Output Example |
 | - | - | - | - |
-| S | <left_speed> <right_speed> | Sets the speed of the wheels by providing 2 4-digit numbers separated by a space |
+| M | <left_speed> <right_speed> | Sets the speed of the wheels by providing 2 4-digit numbers separated by a space |
 | ! | None | Alarm mode. Completely stops all movement and ignores future commands | - |
-| ~ | None | Disables alarm mode | - |
+| ~ | None | Stops alarm mode | - |
 
 ## Torso
 
@@ -240,7 +242,7 @@ The Torso microcontroller is meant to establish communication between the eyes a
 | R | Hand command | Executes a movement command on the right hand |
 | M | <left_speed> <right_speed> | Sets the speed of the wheels |
 | ! | None | Sets the left hand, the right hand and the eyes in alarm mode. All movement will be instantly stopped and the eyes will only show black |
-| ~ | None | Disables alarm mode for the left hand, the right hand and the eyes |
+| ~ | None | Stops alarm mode for the left hand, the right hand and the eyes |
 
 ## Right hand
 
@@ -269,7 +271,7 @@ Controls the servo motors in the right hand.
 | S | number | Sets the speed that the longest operation should have. Any shorter operations will be slowed down to sync with the longest |
 | M | {index1}{value1} {index2}{value2} ... {indexN}{valueN} | Moves certain motors to certain angles. The index is the index in the order of the motors |
 | ! | None | Sets the hand in alarm mode. All movement will be instantly stopped |
-| ~ | None | Disables alarm mode for the hand |
+| ~ | None | Stops alarm mode for the hand |
 
 ### Order
 
@@ -327,7 +329,7 @@ Controls what is displayed on the eyes
 | Command | Value | Description |
 | - | - | - |
 | ! | None | Sets the hand in alarm mode. All movement will be instantly stopped |
-| ~ | None | Disables alarm mode for the hand |
+| ~ | None | Stops alarm mode for the hand |
 
 More coming soon for eyes ...
 
