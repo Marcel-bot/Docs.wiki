@@ -11,4 +11,6 @@
 * [Electronica](https://github.com/Marcel-bot/Docs/wiki/Electronica)
 * [Mecanică](https://github.com/Marcel-bot/Docs/wiki/Mecanica)
 * [Design Industrial](https://github.com/Marcel-bot/Docs/wiki/Design-industrial)
-* [Software]()
+* [Embedded](https://github.com/Marcel-bot/Docs/wiki/Embedded)
+* [Aplicație](https://github.com/Marcel-bot/Docs/wiki/Application)
+* [Logică generală](https://github.com/Marcel-bot/Docs/wiki/General-logic)
