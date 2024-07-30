@@ -44,9 +44,16 @@ Programarea acțiunilor înseamnă programarea unei acțiuni pentru viitor. Acț
 
 # Detectarea schimbărilor video și procesarea imaginii
 
+În starea lui de bază, singura acțiune pe care o face Marcel este clipitul. De cele mai multe ori, interacționarea directă cu Marcel se realizează prin intermediul vocii sau textului. O metodă mai puțin utilizată de input pasiv este detectarea schimbărilor.
+Marcel se uită constant la output-ul video. Dacă detectează o schimbare prea mare, acesta va analiza imaginea curentă, o va descrie și va stoca sub formă de text rezultatul. În funcție de situație, dacă acesta consideră că trebuie să acționeze (de exemplu în cazul în care i se arată o foaie de hârtie unde i se spune să facă ceva), atunci el va programa anumite evenimente, în funcție de caz.
+
 # Detectarea schimbărilor audio și STT
 
+Metoda principală de comunicare cu Marcel este prin intermediul audio. Marcel ascultă constant pentru schimbări audio și îcearcă să aplice un algoritm de tip TTS (Text To Speech) pe respectivul audio. Dacă detectează ceva, atunci textul va fi trimis către modelul LLM, altfel, sunetul va fi luat în considerare ca ambiental. Modelul de STT folosit este cel de la Google.
+
 # Procesarea textului, modelele de chat și TTS
+
+Modelul generează în format JSON o listă de acțiuni pe care le poate defini, acestea fiind mai bine descrise în secțiunea Sistemul de evenimente și acțiuni. Acesta poate îmbina diferite tipuri de comenzi pentru a se folosi de informații pe care le află în conversația curentă. Ca LLM, folosim un model de llama3 rulat local cu 8.03B de parametri ce deține informații generale despre proiect, creatori și puțină istorie a concursurilor la care am fost. De asemenea, LLM-ul a primit instrucțiuni clare să se comporte de parcă el chiar ar fi Marcel.
 
 # Salvarea instanțelor
 
