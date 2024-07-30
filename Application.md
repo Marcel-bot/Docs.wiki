@@ -1,92 +1,93 @@
-# Description
+### Descriere
 
-### Description
+Aplicația MARCEL este o aplicație desktop destinată controlului robotului umanoid MARCEL. Are 6 pagini principale (**Acasă**, **Debug**, **Cameră**, **Chat**, **Mâini**, **Ochi**), fiecare controlând o anumită caracteristică.
 
-The MARCEL Application is a desktop app meant to control the humanoid robot MARCEL. It has 6 main pages (**Home**, **Debug**, **Camera**, **Chat**, **Hands**, **Eyes**), each controlling a certain feature.
+### Tehnologii
 
-### Technologies
 
 - NextJS
 - React
 - Tailwind
 - Electron
 
-## Pages
+## Pagini
 
 ### **Home**
 
 ![Untitled](https://github.com/user-attachments/assets/e2377884-3a7e-4fa2-b01a-eeadcd0712d2)
 
-The home page is meant to allow the user to quickly interact with MARCEL. It presents the following widgets:
+### Home
+
+Home este destinată utilizatorului pentru a interacționa rapid cu MARCEL. Prezintă următoarele widget-uri:
 
 - Chat
-    - A quick and handy way to directly talk to MARCEL
-    - Shows the current chatting context
-- Gestures
-    - A list of motion gestures that can be directly triggered which make MARCEL to perform certain pre-known motions using its head and hands
-- Quick actions
-    - A list of actions that immediately take effect that make MARCEL to perform more complex actions
-- Speak
-    - A testing environment through which we can make MARCEL directly talk
+    - O modalitate rapidă și convenabilă de a vorbi direct cu MARCEL
+    - Afișează contextul actual al conversației
+- Gesturi
+    - O listă de gesturi de mișcare care pot fi declanșate direct, făcându-l pe MARCEL să execute anumite mișcări prestabilite folosind capul și mâinile
+- Acțiuni rapide
+    - O listă de acțiuni care au efect imediat, făcându-l pe MARCEL să execute acțiuni mai complexe
+- Vorbește
+    - Un mediu de testare prin care putem face ca MARCEL să vorbească direct
 - Status
-    - The current status of MARCEL
-- Camera
-    - A widget where we can see what MARCEL sees as well as the status, and the frames per second
-- Toolbar
-    - An easy access toolbar we can use to turn on or off the camera, microphone, speaker, or the entire robot
+    - Starea actuală a lui MARCEL
+- Cameră
+    - Un widget unde putem vedea ce vede MARCEL, precum și statusul și numărul de cadre pe secundă
+- Bara de unelte
+    - O bară de unelte cu acces rapid pe care o putem folosi pentru a porni sau opri camera, microfonul, difuzorul sau întregul robot
 
 ### Debug
 
 ![Untitled](https://github.com/user-attachments/assets/2a3ed146-ffda-4395-a752-54d76fa8533c)
 
-The debug page is meant to allow debugging when interacting with MARCEL. It presents multiple terminal windows:
+Pagina Debug este destinată depanării în interacțiunea cu MARCEL. Prezintă mai multe ferestre terminale:
 
 - Terminal
-    - A Linux terminal MARCEL constantly has access to and can execute anything it wants
-- Serial console - Hand
-    - The UART output of the ESP32 managing hand movement
-- Serial console - Eyes
-    - The UART output of the ESP32 managing eyes display
-- Logs
-    - Shows the logs of MARCEL, all events that have fired, basically a big history
+    - Un terminal Linux la care MARCEL are acces constant și poate executa orice dorește
+- Consolă serială - Mână
+    - Ieșirea UART a ESP32 care gestionează mișcarea mâinii
+- Consolă serială - Ochi
+    - Ieșirea UART a ESP32 care gestionează afișajul ochilor
+- Jurnale
+    - Afișează jurnalele lui MARCEL, toate evenimentele declanșate, practic un istoric mare
 
 ### Camera
 
-![Untitled](https://github.com/user-attachments/assets/39548ce5-5e83-4937-9530-1a52899333b5)
+Pagina Cameră este destinată să ofere mai mult control asupra modului în care funcționează și afișează camera:
 
-The camera page is meant to give more control over how the camera works and displays:
-
-- Camera
-    - The main widget
-    - Displays the image, the status and the frames per second of the camera
-- Change resolution
-    - changes the resolution of the camera
-- Change recognition model
-    - Changes the model used for recognition
-- Capture
-    - Instantly captures an image through the camera
-- Upload image
-    - Uploads an image for MARCEL to see
+- Cameră
+    - Widgetul principal
+    - Afișează imaginea, statusul și numărul de cadre pe secundă ale camerei
+- Schimbare rezoluție
+    - Schimbă rezoluția camerei
+- Schimbare model de recunoaștere
+    - Schimbă modelul utilizat pentru recunoaștere
+- Captură
+    - Capturează instantaneu o imagine prin camera
+- Încărcare imagine
+    - Încarcă o imagine pentru ca MARCEL să o vadă
 
 ### Chat
 
 ![Untitled](https://github.com/user-attachments/assets/a0fc9ecc-3518-4813-b094-1464a62f45b2)
 
-The chat allows the user to control how MARCEL behaves in conversation, as well as controlling the audio and figuring conversation management:
+### Chat
+
+Chatul permite utilizatorului să controleze modul în care MARCEL se comportă în conversație, precum și să controleze audio-ul și gestionarea conversației:
 
 - Chat
-    - Allows the user to communicate with MARCEL either as System, User or Bot, depending on the mode selected. MARCEL will only respond to User commands
-- Load, Delete, Save conversation
-    - Allows the user to manage conversations
-- Audio input / output
-    - Shows the audio coming in an out and manages volume
-- Model settings
-    - Controls the language as well as the chat model for MARCEL
+    - Permite utilizatorului să comunice cu MARCEL fie ca Sistem, Utilizator sau Bot, în funcție de modul selectat. MARCEL va răspunde doar comenzilor de la Utilizator
+- Încărcare, Ștergere, Salvare conversație
+    - Permite utilizatorului să gestioneze conversațiile
+- Intrare / ieșire audio
+    - Afișează audio-ul de intrare și ieșire și gestionează volumul
+- Setări model
+    - Controlează limba și modelul de chat pentru MARCEL
 
-### Hands
+### Mâini
 
-Allows manually controlling the hands as well as programming gestures and quick actions.
+Permite controlul manual al mâinilor, precum și programarea gesturilor și a acțiunilor rapide.
 
-### Eyes
+### Ochi
 
-Controls and sees what is displayed on the eyes
+Controlează și afișează ceea ce este prezentat pe ochi
